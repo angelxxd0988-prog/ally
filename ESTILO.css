@@ -1,0 +1,2158 @@
+/* ========================================= */
+/* RESET */
+/* ========================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    overflow-x:hidden;
+
+    color:white;
+
+    min-height:100vh;
+
+    background:
+
+    linear-gradient(
+
+        to bottom,
+
+        #050816 0%,
+
+        #101936 20%,
+
+        #1d2550 45%,
+
+        #35285e 70%,
+
+        #4d316d 100%
+
+    );
+
+    position:relative;
+
+}
+
+/* ========================================= */
+/* SCROLL */
+/* ========================================= */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#d8a8ff;
+
+    border-radius:20px;
+
+}
+
+/* ========================================= */
+/* PARTICULAS MAGICAS */
+/* ========================================= */
+
+.magic-particles{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:0;
+
+    pointer-events:none;
+
+    background-image:
+
+        radial-gradient(
+
+            rgba(255,255,255,.5) 1px,
+
+            transparent 1px
+
+        );
+
+    background-size:
+
+        80px 80px;
+
+    opacity:.15;
+
+}
+
+/* ========================================= */
+/* LUCIERNAGAS */
+/* ========================================= */
+
+.fireflies{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    z-index:1;
+
+}
+
+.firefly{
+
+    position:absolute;
+
+    width:6px;
+
+    height:6px;
+
+    border-radius:50%;
+
+    background:#ffd700;
+
+    box-shadow:
+
+        0 0 20px
+
+        #ffd700;
+
+    animation:
+
+        fly linear infinite;
+
+}
+
+@keyframes fly{
+
+    from{
+
+        transform:
+            translateY(0);
+
+        opacity:0;
+
+    }
+
+    20%{
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:
+            translateY(-120vh);
+
+        opacity:0;
+
+    }
+
+}
+
+/* ========================================= */
+/* CORAZONES */
+/* ========================================= */
+
+.hearts-container{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:2;
+
+}
+
+.heart{
+
+    position:absolute;
+
+    bottom:-50px;
+
+    animation:
+
+        heartFloat linear forwards;
+
+}
+
+@keyframes heartFloat{
+
+    from{
+
+        transform:
+            translateY(0);
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:
+            translateY(-120vh);
+
+        opacity:0;
+
+    }
+
+}
+
+/* ========================================= */
+/* HERO */
+/* ========================================= */
+
+.hero{
+
+    min-height:100vh;
+
+    position:relative;
+
+    overflow:hidden;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+
+/* ========================================= */
+/* CASTILLO */
+/* ========================================= */
+
+.castle-image{
+
+    position:absolute;
+
+    left:50%;
+
+    top:0;
+
+    transform:
+
+        translateX(-50%);
+
+    width:
+
+        min(1000px,95vw);
+
+    max-height:
+
+        90vh;
+
+    object-fit:
+
+        contain;
+
+    z-index:1;
+
+    pointer-events:none;
+
+    filter:
+
+        drop-shadow(
+
+            0 0 60px
+
+            rgba(
+
+                255,
+                215,
+                0,
+                .15
+
+            )
+
+        );
+
+    mask-image:
+
+        linear-gradient(
+
+            to bottom,
+
+            rgba(0,0,0,1) 60%,
+
+            rgba(0,0,0,0)
+
+        );
+
+    -webkit-mask-image:
+
+        linear-gradient(
+
+            to bottom,
+
+            rgba(0,0,0,1) 60%,
+
+            rgba(0,0,0,0)
+
+        );
+
+}
+
+/* ========================================= */
+/* OVERLAY */
+/* ========================================= */
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    z-index:2;
+
+    background:
+
+        radial-gradient(
+
+            circle at top,
+
+            rgba(
+
+                255,
+                255,
+                255,
+                .10
+
+            ),
+
+            transparent 65%
+
+        );
+
+}
+
+/* ========================================= */
+/* HERO CONTENT */
+/* ========================================= */
+
+.hero-content{
+
+    position:relative;
+
+    z-index:5;
+
+    max-width:850px;
+
+}
+
+.magic-text{
+
+    font-family:
+
+        'Cinzel',
+
+        serif;
+
+    color:#ffd700;
+
+    letter-spacing:2px;
+
+    margin-bottom:20px;
+
+}
+
+.hero h1{
+
+    font-family:
+
+        'Dancing Script',
+
+        cursive;
+
+    font-size:
+
+        clamp(
+
+            4rem,
+
+            10vw,
+
+            8rem
+
+        );
+
+    text-shadow:
+
+        0 0 25px
+
+        rgba(
+
+            255,
+            255,
+            255,
+            .35
+
+        );
+
+}
+
+.hero h2{
+
+    color:#ffd6f2;
+
+    font-size:2rem;
+
+    margin-top:10px;
+
+}
+
+.hero-description{
+
+    max-width:650px;
+
+    margin:25px auto;
+
+    line-height:1.8;
+
+    font-size:1.1rem;
+
+}
+
+/* ========================================= */
+/* INDICADOR DE SCROLL */
+/* ========================================= */
+
+.scroll-magic{
+
+    margin-top:35px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:10px;
+
+    opacity:.9;
+
+}
+
+.scroll-magic span{
+
+    color:#ffe2ff;
+
+    font-size:.95rem;
+
+}
+
+.magic-arrow{
+
+    font-size:2rem;
+
+    animation:
+
+        bounce 2s infinite;
+
+}
+
+@keyframes bounce{
+
+    0%,100%{
+
+        transform:
+            translateY(0);
+
+    }
+
+    50%{
+
+        transform:
+            translateY(12px);
+
+    }
+
+}
+
+/* ========================================= */
+/* BOTONES */
+/* ========================================= */
+
+.hero-buttons{
+
+    margin-top:30px;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+button{
+
+    padding:
+
+        16px 34px;
+
+    border:none;
+
+    border-radius:999px;
+
+    cursor:pointer;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    background:
+
+        linear-gradient(
+
+            45deg,
+
+            #ffd700,
+
+            #ffb6d9
+
+        );
+
+    color:#1f1f1f;
+
+    transition:.3s;
+
+    box-shadow:
+
+        0 10px 30px
+
+        rgba(
+
+            255,
+            215,
+            0,
+            .3
+
+        );
+
+}
+
+button:hover{
+
+    transform:
+
+        translateY(-5px)
+
+        scale(1.03);
+
+}
+
+/* ========================================= */
+/* SECCIONES */
+/* ========================================= */
+
+.section{
+
+    width:
+
+        min(
+
+            1200px,
+
+            92%
+
+        );
+
+    margin:auto;
+
+    padding:
+
+        100px 0;
+
+    position:relative;
+
+    z-index:5;
+
+}
+
+.title{
+
+    text-align:center;
+
+    margin-bottom:45px;
+
+    font-family:
+
+        'Cinzel',
+
+        serif;
+
+    color:#ffe2ff;
+
+    font-size:
+
+        clamp(
+
+            2rem,
+
+            4vw,
+
+            3rem
+
+        );
+
+}
+
+/* ========================================= */
+/* CARTA */
+/* ========================================= */
+
+.letter{
+
+    position:relative;
+
+    max-width:900px;
+
+    margin:auto;
+
+    padding:50px;
+
+    border-radius:35px;
+
+    background:
+
+        rgba(
+
+            255,
+            255,
+            255,
+            .08
+
+        );
+
+    backdrop-filter:
+
+        blur(15px);
+
+    border:
+
+        1px solid
+
+        rgba(
+
+            255,
+            255,
+            255,
+            .15
+
+        );
+
+    line-height:2;
+
+    box-shadow:
+
+        0 0 50px
+
+        rgba(
+
+            255,
+            255,
+            255,
+            .05
+
+        );
+
+}
+
+.wax-seal{
+
+    position:absolute;
+
+    top:-25px;
+
+    right:35px;
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    background:
+
+        radial-gradient(
+
+            #ff4f85,
+
+            #b50043
+
+        );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:1.5rem;
+
+}
+
+/* ========================================= */
+/* PERSONAJES */
+/* ========================================= */
+
+.section-character{
+
+    position:absolute;
+
+    width:120px;
+
+    z-index:4;
+
+    animation:
+
+        float 7s
+
+        ease-in-out
+
+        infinite;
+
+}
+
+.bella-side{
+
+    left:-20px;
+
+    top:100px;
+
+}
+
+@keyframes float{
+
+    0%{
+
+        transform:
+            translateY(0);
+
+    }
+
+    50%{
+
+        transform:
+            translateY(-15px);
+
+    }
+
+    100%{
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+/* ========================================= */
+/* RESPONSIVE */
+/* ========================================= */
+
+@media(max-width:768px){
+
+    .hero h2{
+
+        font-size:1.5rem;
+
+    }
+
+    .hero-description{
+
+        font-size:.95rem;
+
+    }
+
+    .letter{
+
+        padding:30px;
+
+    }
+
+    .section-character{
+
+        width:70px;
+
+    }
+
+    .castle-image{
+
+        width:95vw;
+
+        max-height:70vh;
+
+    }
+
+}
+/* ========================================= */
+/* TIMELINE PREMIUM */
+/* ========================================= */
+
+.timeline-container{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(250px,1fr)
+        );
+
+    gap:25px;
+
+}
+
+.timeline-card{
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            .08
+        );
+
+    backdrop-filter:
+        blur(15px);
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .1
+        );
+
+    padding:35px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    transition:.4s;
+
+    box-shadow:
+
+        0 0 30px
+        rgba(
+            255,
+            255,
+            255,
+            .05
+        );
+
+}
+
+.timeline-card:hover{
+
+    transform:
+        translateY(-12px);
+
+    box-shadow:
+
+        0 0 40px
+        rgba(
+            255,
+            215,
+            0,
+            .12
+        );
+
+}
+
+.timeline-card span{
+
+    font-size:2.5rem;
+
+}
+
+.timeline-card h3{
+
+    margin:15px 0;
+
+}
+
+/* ========================================= */
+/* DIVISOR MAGICO */
+/* ========================================= */
+
+.magic-divider{
+
+    text-align:center;
+
+    font-size:2rem;
+
+    margin:40px 0;
+
+    opacity:.85;
+
+}
+
+/* ========================================= */
+/* CARRUSEL */
+/* ========================================= */
+
+.gallery-subtitle{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+    color:#ffe2ff;
+
+}
+
+.carousel-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:600px;
+
+    perspective:2000px;
+
+}
+
+.carousel{
+
+    position:relative;
+
+    width:250px;
+
+    height:360px;
+
+    transform-style:
+        preserve-3d;
+
+    animation:
+        rotate3d 25s linear infinite;
+
+}
+
+.carousel:hover{
+
+    animation-play-state:
+        paused;
+
+}
+
+.carousel span{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    transform:
+
+        rotateY(
+            calc(var(--i) * 60deg)
+        )
+
+        translateZ(450px);
+
+}
+
+.carousel img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    border-radius:25px;
+
+    border:5px solid white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:
+
+        0 25px 50px
+        rgba(
+            0,
+            0,
+            0,
+            .45
+        );
+
+}
+
+.carousel img:hover{
+
+    transform:
+        scale(1.05);
+
+}
+
+@keyframes rotate3d{
+
+    from{
+
+        transform:
+            rotateY(0deg);
+
+    }
+
+    to{
+
+        transform:
+            rotateY(360deg);
+
+    }
+
+}
+
+/* ========================================= */
+/* PERSONAJES */
+/* ========================================= */
+
+.marie-gallery{
+
+    right:-20px;
+
+    top:50px;
+
+}
+
+.walle-video{
+
+    right:0;
+
+    top:80px;
+
+    width: 200px;
+
+}
+
+/* ========================================= */
+/* JARDIN MAGICO */
+/* ========================================= */
+
+.tulipanes-section{
+
+    position:relative;
+
+    min-height:950px;
+
+    overflow:hidden;
+
+    border-radius:40px;
+
+    background:
+
+        linear-gradient(
+
+            to bottom,
+
+            rgba(
+                255,
+                255,
+                255,
+                .04
+            ),
+
+            rgba(
+                255,
+                255,
+                255,
+                .01
+            )
+
+        );
+
+    backdrop-filter:
+        blur(15px);
+
+    box-shadow:
+
+        0 0 50px
+        rgba(
+            255,
+            255,
+            255,
+            .05
+        );
+
+}
+
+.garden-subtitle{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+    color:#ffe5f4;
+
+}
+
+.contador-tulipanes{
+
+    text-align:center;
+
+    font-size:1.2rem;
+
+    font-weight:600;
+
+    margin-bottom:40px;
+
+    color:#ffd6ec;
+
+}
+
+/* ========================================= */
+/* TINKER BELL */
+/* ========================================= */
+
+.garden-fairy{
+
+    position:absolute;
+
+    top:20px;
+
+    right:40px;
+
+    width:120px;
+
+    animation:
+        float 5s
+        ease-in-out
+        infinite;
+
+}
+
+/* ========================================= */
+/* JARDIN ORGANICO */
+/* ========================================= */
+
+.garden{
+
+    position:relative;
+
+    width:100%;
+
+    height:700px;
+
+}
+
+.garden::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+        radial-gradient(
+            rgba(
+                255,
+                255,
+                255,
+                .05
+            ) 1px,
+
+            transparent 1px
+        );
+
+    background-size:
+        80px 80px;
+
+    opacity:.5;
+
+}
+
+/* ========================================= */
+/* TULIPANES */
+/* ========================================= */
+
+.tulipan{
+
+    position:absolute;
+
+    width:100px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    animation:
+        viento 4s
+        ease-in-out
+        infinite;
+
+    filter:
+
+        drop-shadow(
+            0 0 15px
+            rgba(
+                255,
+                182,
+                193,
+                .35
+            )
+        );
+
+}
+
+.tulipan:hover{
+
+    transform:
+        scale(1.15);
+
+}
+
+.tulipan.descubierto{
+
+    filter:
+
+        drop-shadow(
+            0 0 25px
+            #ffb6d9
+        );
+
+}
+
+/* Posiciones */
+
+.t1{ left:5%; top:45%; }
+.t2{ left:18%; top:20%; }
+.t3{ left:30%; top:55%; }
+.t4{ left:45%; top:30%; }
+.t5{ left:60%; top:55%; }
+.t6{ left:80%; top:25%; }
+
+.t7{ left:12%; top:70%; }
+.t8{ left:35%; top:75%; }
+.t9{ left:55%; top:15%; }
+.t10{ left:70%; top:75%; }
+.t11{ left:85%; top:55%; }
+.t12{ left:48%; top:85%; }
+
+@keyframes viento{
+
+    0%{
+        transform:rotate(-3deg);
+    }
+
+    50%{
+        transform:rotate(3deg);
+    }
+
+    100%{
+        transform:rotate(-3deg);
+    }
+
+}
+
+/* ========================================= */
+/* MENSAJE FINAL DEL JARDIN */
+/* ========================================= */
+
+#mensajeFinalJardin{
+
+    display:none;
+
+    max-width:700px;
+
+    margin:40px auto 0;
+
+    padding:35px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    background:
+
+        linear-gradient(
+            45deg,
+            #fff0f7,
+            #ffe4fa
+        );
+
+    color:#c04b8b;
+
+    box-shadow:
+
+        0 0 30px
+        rgba(
+            255,
+            255,
+            255,
+            .2
+        );
+
+}
+
+/* ========================================= */
+/* TARJETA 7 MESES */
+/* ========================================= */
+
+.together-card{
+
+    max-width:550px;
+
+    margin:auto;
+
+    text-align:center;
+
+    padding:50px;
+
+    border-radius:35px;
+
+    background:
+
+        rgba(
+            255,
+            255,
+            255,
+            .08
+        );
+
+    backdrop-filter:
+        blur(15px);
+
+    border:
+
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .15
+        );
+
+    box-shadow:
+
+        0 0 50px
+        rgba(
+            255,
+            255,
+            255,
+            .08
+        );
+
+}
+
+.heart-big{
+
+    font-size:3rem;
+
+}
+
+.months{
+
+    display:block;
+
+    margin:20px 0;
+
+    font-size:3rem;
+
+    color:#ffd700;
+
+    font-family:
+        'Cinzel',
+        serif;
+
+}
+
+/* ========================================= */
+/* VIDEO */
+/* ========================================= */
+
+video{
+
+    width:100%;
+
+    border-radius:30px;
+
+    box-shadow:
+
+        0 25px 50px
+        rgba(
+            0,
+            0,
+            0,
+            .4
+        );
+
+}
+/* ========================================= */
+/* LIBRO ENCANTADO */
+/* ========================================= */
+
+.secret{
+
+    text-align:center;
+
+}
+
+.magic-book{
+
+    max-width:700px;
+
+    margin:auto;
+
+    perspective:1000px;
+
+}
+
+.book-cover{
+
+    background:
+
+        linear-gradient(
+            45deg,
+            #a85dff,
+            #ff7fb3
+        );
+
+    padding:30px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    cursor:pointer;
+
+    font-size:1.3rem;
+
+    font-weight:bold;
+
+    box-shadow:
+
+        0 20px 40px
+        rgba(
+            0,
+            0,
+            0,
+            .25
+        );
+
+    transition:.4s;
+
+    color:white;
+
+}
+
+.book-cover:hover{
+
+    transform:
+        rotateX(10deg)
+        scale(1.02);
+
+}
+
+.book-content{
+
+    display:none;
+
+    margin-top:20px;
+
+    background:
+
+        rgba(
+            255,
+            255,
+            255,
+            .08
+        );
+
+    backdrop-filter:
+        blur(15px);
+
+    padding:35px;
+
+    border-radius:25px;
+
+    border:
+
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .15
+        );
+
+}
+
+.secret-princess{
+
+    width:120px;
+
+    margin-bottom:20px;
+
+    animation:
+        float 6s
+        ease-in-out
+        infinite;
+
+}
+
+/* ========================================= */
+/* MODAL TULIPAN */
+/* ========================================= */
+
+#modalTulipan{
+
+    display:none;
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+        rgba(
+            0,
+            0,
+            0,
+            .8
+        );
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:99999;
+
+    backdrop-filter:
+        blur(8px);
+
+}
+
+.modal-content{
+
+    width:
+        min(
+            500px,
+            90%
+        );
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #fff7fc,
+            #ffe7f3
+        );
+
+    color:#4a2a42;
+
+    padding:40px;
+
+    border-radius:35px;
+
+    text-align:center;
+
+    position:relative;
+
+    animation:
+        modalAppear .35s ease;
+
+    box-shadow:
+
+        0 0 50px
+        rgba(
+            255,
+            182,
+            193,
+            .35
+        );
+
+}
+
+.modal-content h3{
+
+    font-size:3rem;
+
+    margin-bottom:10px;
+
+}
+
+#mensajeTulipan{
+
+    font-size:1.15rem;
+
+    line-height:1.8;
+
+}
+
+#cerrarTulipan{
+
+    position:absolute;
+
+    top:15px;
+
+    right:20px;
+
+    font-size:1.4rem;
+
+    cursor:pointer;
+
+    color:#a34a7a;
+
+}
+
+@keyframes modalAppear{
+
+    from{
+
+        transform:
+            scale(.8);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:
+            scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+/* ========================================= */
+/* MODAL FOTOS */
+/* ========================================= */
+
+#photoModal{
+
+    display:none;
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+        rgba(
+            0,
+            0,
+            0,
+            .9
+        );
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:99999;
+
+}
+
+#photoModalImg{
+
+    max-width:90vw;
+
+    max-height:90vh;
+
+    border-radius:25px;
+
+    box-shadow:
+
+        0 0 50px
+        rgba(
+            255,
+            255,
+            255,
+            .15
+        );
+
+}
+
+#closePhoto{
+
+    position:absolute;
+
+    top:25px;
+
+    right:35px;
+
+    font-size:2rem;
+
+    color:white;
+
+    cursor:pointer;
+
+}
+
+/* ========================================= */
+/* FINAL CINEMATOGRAFICO */
+/* ========================================= */
+
+.final{
+
+    position:relative;
+
+    text-align:center;
+
+    padding:150px 20px;
+
+    background:
+
+        linear-gradient(
+            to top,
+            #1b102e,
+            #35285e,
+            #4d316d
+        );
+
+    overflow:hidden;
+
+}
+
+.final::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+        radial-gradient(
+
+            circle at center,
+
+            rgba(
+                255,
+                215,
+                0,
+                .08
+            ),
+
+            transparent 60%
+
+        );
+
+    pointer-events:none;
+
+}
+
+.final h1{
+
+    font-family:
+        'Dancing Script',
+        cursive;
+
+    font-size:
+        clamp(
+            3rem,
+            7vw,
+            5.5rem
+        );
+
+    margin-bottom:20px;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.final p{
+
+    max-width:650px;
+
+    margin:0 auto 30px;
+
+    line-height:1.8;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+/* ========================================= */
+/* BRILLO DE BOTONES */
+/* ========================================= */
+
+button{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+button::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-50%;
+
+    left:-100%;
+
+    width:60%;
+
+    height:200%;
+
+    background:
+
+        linear-gradient(
+
+            transparent,
+
+            rgba(
+                255,
+                255,
+                255,
+                .4
+            ),
+
+            transparent
+
+        );
+
+    transform:
+        rotate(25deg);
+
+    transition:.8s;
+
+}
+
+button:hover::before{
+
+    left:150%;
+
+}
+
+/* ========================================= */
+/* RESPONSIVE */
+/* ========================================= */
+
+@media(max-width:768px){
+
+    .carousel{
+
+        width:160px;
+
+        height:230px;
+
+    }
+
+    .carousel span{
+
+        transform:
+
+            rotateY(
+                calc(var(--i) * 60deg)
+            )
+
+            translateZ(260px);
+
+    }
+
+    .garden{
+
+        height:900px;
+
+    }
+
+    .tulipan{
+
+        width:70px;
+
+    }
+
+    .garden-fairy{
+
+        width:80px;
+
+        right:10px;
+
+    }
+
+    .section-character{
+
+        width:70px;
+
+    }
+
+    .together-card{
+
+        padding:35px 25px;
+
+    }
+
+    .months{
+
+        font-size:2.2rem;
+
+    }
+
+    .modal-content{
+
+        padding:25px;
+
+    }
+
+    .final{
+
+        padding:100px 20px;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .hero h1{
+
+        font-size:3.5rem;
+
+    }
+
+    .hero h2{
+
+        font-size:1.3rem;
+
+    }
+
+    .hero-description{
+
+        font-size:.9rem;
+
+    }
+
+    button{
+
+        padding:
+            14px 24px;
+
+        font-size:.9rem;
+
+    }
+
+    .letter{
+
+        padding:25px;
+
+    }
+
+}
+/* ========================================= */
+/* VIDEO CINEMATOGRAFICO */
+/* ========================================= */
+
+.video-section{
+
+    text-align:center;
+
+}
+
+.video-container{
+
+    width:100%;
+
+    max-width:700px;
+
+    margin:40px auto;
+
+    border-radius:35px;
+
+    overflow:hidden;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            .05
+        );
+
+    backdrop-filter:blur(15px);
+
+    padding:12px;
+
+    box-shadow:
+        0 25px 60px rgba(0,0,0,.35),
+        0 0 35px rgba(255,215,0,.08);
+
+}
+
+.video-container video{
+
+    width:100%;
+
+    display:block;
+
+    border-radius:25px;
+
+    max-height:650px;
+
+    object-fit:contain;
+
+    background:#000;
+
+}
+
+/* TELEFONO */
+
+@media(max-width:768px){
+
+    .video-container{
+
+        max-width:95%;
+
+        padding:8px;
+
+        border-radius:25px;
+
+    }
+
+}
+/* ========================================= */
+/* MENSAJE DISNEY */
+/* ========================================= */
+
+.princess-note{
+
+    max-width:750px;
+
+    margin:40px auto 0;
+
+    padding:35px;
+
+    text-align:center;
+
+    border-radius:30px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            .08
+        );
+
+    backdrop-filter:blur(15px);
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .15
+        );
+
+    box-shadow:
+        0 0 40px
+        rgba(
+            255,
+            215,
+            0,
+            .08
+        );
+
+}
+
+.princess-note h3{
+
+    color:#ffd700;
+
+    margin-bottom:20px;
+
+    font-family:'Cinzel', serif;
+
+}
+
+.princess-note p{
+
+    color:#ffe6f7;
+
+    line-height:1.9;
+
+}
+.rapunzel-letter{
+    right:-180px;
+    top:120px;
+}
+
+.cenicienta-time{
+    left:-20px;
+    top:120px;
+}
+
+.stitch-gallery{
+    left:-20px;
+    bottom:80px;
+}
+
+.pascal-garden{
+    left:20px;
+    top:40px;
+}
+
+.up-love{
+    right:-20px;
+    top:100px;
+}
+
+.eve-video{
+    left:-10px;
+    top:100px;
+}
+
+.lumiere-book{
+    right:-20px;
+    top:120px;
+}
+
+.mickey-final{
+    left:30px;
+    top:80px;
+    width:200px;
+}
+
+.minnie-final{
+    right:30px;
+    top:80px;
+    width:130px;
+}
